@@ -39,8 +39,8 @@ header {
 }
 
 .logo {
-  font-size: 17px;
-  letter-spacing: 3px;
+  font-size: 25px;
+  letter-spacing: 4px;
 }
 
 nav a {
@@ -158,10 +158,10 @@ h1 {
   letter-spacing: 1px;
 }
 
-/* Фотография 07 по центру */
+/* Седьмая фотография по центру */
 .gallery .item:last-child {
-  grid-column: 1 / -1;
-  width: calc(50% - 12.5px);
+  grid-column: 1 / 3;
+  width: 50%;
   justify-self: center;
 }
 
@@ -191,6 +191,11 @@ footer {
 
   header {
     padding: 22px 5%;
+  }
+
+  .logo {
+    font-size: 19px;
+    letter-spacing: 2px;
   }
 
   .collection {
