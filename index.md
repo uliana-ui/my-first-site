@@ -64,9 +64,10 @@ nav a {
 }
 
 h1 {
-  font-size: clamp(48px, 9vw, 100px);
+  font-size: clamp(70px, 13vw, 150px);
   font-weight: normal;
-  letter-spacing: -3px;
+  letter-spacing: -5px;
+  line-height: 0.95;
 }
 
 .hero p:last-child {
