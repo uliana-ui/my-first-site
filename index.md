@@ -121,24 +121,14 @@ h1 {
   display: flex;
   align-items: center;
   justify-content: center;
-  transition: background 0.3s;
-}
-
-.photo:hover {
-  background: #E8D9B9;
-}
-
-.placeholder {
-  color: var(--sand);
-  text-align: center;
-  font-size: 13px;
-  line-height: 2;
+  overflow: hidden;
 }
 
 .photo img {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  display: block;
   transition: transform 0.5s;
 }
 
@@ -242,7 +232,7 @@ footer {
 
     <div class="item">
       <div class="photo">
-        <div class="placeholder">01<br>Місце для фотографії</div>
+        <img src="1.jpg" alt="Кераміка 01">
       </div>
       <div class="caption">
         <span class="number">01</span>
@@ -252,7 +242,7 @@ footer {
 
     <div class="item">
       <div class="photo">
-        <div class="placeholder">02<br>Місце для фотографії</div>
+        <img src="2.jpg" alt="Кераміка 02">
       </div>
       <div class="caption">
         <span class="number">02</span>
@@ -262,7 +252,7 @@ footer {
 
     <div class="item">
       <div class="photo">
-        <div class="placeholder">03<br>Місце для фотографії</div>
+        <img src="3.jpg" alt="Кераміка 03">
       </div>
       <div class="caption">
         <span class="number">03</span>
@@ -272,7 +262,7 @@ footer {
 
     <div class="item">
       <div class="photo">
-        <div class="placeholder">04<br>Місце для фотографії</div>
+        <img src="4.jpg" alt="Кераміка 04">
       </div>
       <div class="caption">
         <span class="number">04</span>
@@ -282,7 +272,7 @@ footer {
 
     <div class="item">
       <div class="photo">
-        <div class="placeholder">05<br>Місце для фотографії</div>
+        <img src="5.jpg" alt="Кераміка 05">
       </div>
       <div class="caption">
         <span class="number">05</span>
@@ -292,7 +282,7 @@ footer {
 
     <div class="item">
       <div class="photo">
-        <div class="placeholder">06<br>Місце для фотографії</div>
+        <img src="6.jpg" alt="Кераміка 06">
       </div>
       <div class="caption">
         <span class="number">06</span>
@@ -302,7 +292,7 @@ footer {
 
     <div class="item">
       <div class="photo">
-        <div class="placeholder">07<br>Місце для фотографії</div>
+        <img src="7.jpg" alt="Кераміка 07">
       </div>
       <div class="caption">
         <span class="number">07</span>
