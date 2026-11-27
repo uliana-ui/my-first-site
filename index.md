@@ -158,6 +158,13 @@ h1 {
   letter-spacing: 1px;
 }
 
+/* Фотография 07 по центру */
+.gallery .item:last-child {
+  grid-column: 1 / -1;
+  width: calc(50% - 12.5px);
+  justify-self: center;
+}
+
 footer {
   border-top: 1px solid var(--sand);
   text-align: center;
@@ -171,6 +178,11 @@ footer {
   .gallery {
     grid-template-columns: 1fr;
     gap: 35px;
+  }
+
+  .gallery .item:last-child {
+    grid-column: auto;
+    width: 100%;
   }
 
   .hero {
