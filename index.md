@@ -66,13 +66,12 @@ nav a {
 }
 
 h1 {
-  font-size: clamp(80px, 18vw, 250px);
+  font-size: clamp(70px, 12vw, 170px);
   font-weight: normal;
-  letter-spacing: -0.075em;
-  line-height: 0.85;
-  width: 100%;
-  white-space: nowrap;
-  transform: scaleX(1);
+  letter-spacing: -4px;
+  line-height: 1.05;
+  white-space: normal;
+  margin: 30px 0;
 }
 
 .hero p:last-child {
