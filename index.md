@@ -28,6 +28,7 @@ body {
   background: var(--cream);
   color: var(--brown);
   font-family: Georgia, serif;
+  overflow-x: hidden;
 }
 
 header {
@@ -51,7 +52,8 @@ nav a {
 }
 
 .hero {
-  padding: 110px 10% 100px;
+  width: 100%;
+  padding: 110px 1% 100px;
   text-align: center;
 }
 
@@ -60,25 +62,24 @@ nav a {
   font-size: 10px;
   letter-spacing: 4px;
   color: var(--sand);
-  margin-bottom: 25px;
+  margin-bottom: 35px;
 }
 
 h1 {
-  font-size: clamp(90px, 16vw, 200px);
+  font-size: clamp(80px, 18vw, 250px);
   font-weight: normal;
-  letter-spacing: -8px;
+  letter-spacing: -0.075em;
   line-height: 0.85;
   width: 100%;
+  white-space: nowrap;
+  transform: scaleX(1);
 }
 
 .hero p:last-child {
-  margin-top: 25px;
+  margin-top: 35px;
   color: var(--sand);
   font-size: 15px;
-.hero {
-  padding: 110px 3% 100px;
-  text-align: center;
-}}
+}
 
 .collection {
   padding: 45px 8% 100px;
@@ -165,8 +166,8 @@ h1 {
 
 /* Седьмая фотография по центру */
 .gallery .item:last-child {
-  grid-column: 1 / 3;
-  width: 50%;
+  grid-column: 1 / -1;
+  width: calc(50% - 12.5px);
   justify-self: center;
 }
 
@@ -180,20 +181,6 @@ footer {
 }
 
 @media (max-width: 600px) {
-  .gallery {
-    grid-template-columns: 1fr;
-    gap: 35px;
-  }
-
-  .gallery .item:last-child {
-    grid-column: auto;
-    width: 100%;
-  }
-
-  .hero {
-    padding: 90px 5%;
-  }
-
   header {
     padding: 22px 5%;
   }
@@ -203,8 +190,27 @@ footer {
     letter-spacing: 2px;
   }
 
+  .hero {
+    padding: 90px 0 80px;
+  }
+
+  h1 {
+    font-size: 18vw;
+    letter-spacing: -0.07em;
+  }
+
   .collection {
     padding: 35px 6% 70px;
+  }
+
+  .gallery {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .gallery .item:last-child {
+    grid-column: auto;
+    width: 100%;
   }
 }
 </style>
