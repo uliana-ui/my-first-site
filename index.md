@@ -64,17 +64,21 @@ nav a {
 }
 
 h1 {
-  font-size: clamp(70px, 13vw, 150px);
+  font-size: clamp(90px, 16vw, 200px);
   font-weight: normal;
-  letter-spacing: -5px;
-  line-height: 0.95;
+  letter-spacing: -8px;
+  line-height: 0.85;
+  width: 100%;
 }
 
 .hero p:last-child {
   margin-top: 25px;
   color: var(--sand);
   font-size: 15px;
-}
+.hero {
+  padding: 110px 3% 100px;
+  text-align: center;
+}}
 
 .collection {
   padding: 45px 8% 100px;
